@@ -1,0 +1,5 @@
+1.Create/ login user
+2.Purchase games
+3.show purchased games for logged in user
+4.delete purchased games
+5. top 5 or 10 acheivement holders of a particular game 
